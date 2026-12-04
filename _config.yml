@@ -1,7 +1,7 @@
 title: "Tsz Wai"
 email:
 description: >-
-  Bachelor of Business Administration (BBA) student at The University of Hong Kong.
+  Final-year Accounting & Finance student at HKU.
   Interested in accounting, finance, and data analytics.
 twitter_username:
 github_username: tszwaiii
@@ -12,7 +12,8 @@ search: true
 author:
   name: "Tsz Wai"
   avatar: "/assets/images/bio-photo.jpg"
-  bio: "BBA student interested in accounting, finance, and data analytics."
+  bio: "BBA (Accounting & Finance)
+  The University of Hong Kong, 2027"
   links:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
