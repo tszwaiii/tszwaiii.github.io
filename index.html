@@ -1,7 +1,61 @@
 ---
-# You don't need to edit this file, it's empty on purpose.
-# Edit theme's home layout instead if you wanna make some changes
-# See: https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-layout: home
-author_profile: true
+layout: null
 ---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="{{ site.description | strip_newlines | escape }}">
+    <title>{{ site.title | escape }}</title>
+    <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
+  </head>
+  <body>
+    <div class="portfolio">
+      <aside class="profile" aria-label="Profile">
+        <div class="avatar" aria-hidden="true">TW</div>
+        <h2 class="profile-name">{{ site.author.name | escape }}</h2>
+        <p class="profile-detail">BBA (Accounting &amp; Finance)<br>The University of Hong Kong, 2027</p>
+        <nav class="profile-links" aria-label="Social links">
+          <a href="https://github.com/{{ site.github_username | escape }}">GitHub</a>
+        </nav>
+      </aside>
+
+      <main class="main-content">
+        <header class="intro">
+          <h1>Hi, I'm {{ site.author.name | escape }}.</h1>
+          <p class="lead">Final-year Accounting &amp; Finance student at HKU. Interested in accounting, finance, and data analytics.</p>
+          <ul class="topics" aria-label="Areas of interest">
+            <li>Accounting</li>
+            <li>Finance</li>
+            <li>Data Analytics</li>
+          </ul>
+          <div class="actions">
+            <a class="button button-primary" href="https://github.com/{{ site.github_username | escape }}">Visit my GitHub</a>
+          </div>
+        </header>
+
+        <section class="section" aria-labelledby="profile-heading">
+          <h2 class="section-heading" id="profile-heading">PROFILE</h2>
+          <p class="profile-summary">I’m pursuing a BBA in Accounting &amp; Finance at The University of Hong Kong, with an expected graduation year of 2027. I’m interested in using data analytics to support clear, practical thinking in accounting and finance.</p>
+        </section>
+
+        <section class="section interests" aria-labelledby="interests-heading">
+          <h2 class="section-heading" id="interests-heading">AREAS OF INTEREST</h2>
+          <article class="interest-item">
+            <h3>Accounting</h3>
+            <p>Building a strong foundation in accounting principles and assurance.</p>
+          </article>
+          <article class="interest-item">
+            <h3>Finance</h3>
+            <p>Exploring corporate finance and investment decision-making.</p>
+          </article>
+          <article class="interest-item">
+            <h3>Data analytics</h3>
+            <p>Interested in applying analytical tools to understand financial information.</p>
+          </article>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
