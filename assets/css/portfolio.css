@@ -40,15 +40,11 @@ a:focus-visible { outline: 3px solid #8bb9e5; outline-offset: 3px; }
 .avatar {
   width: 120px;
   height: 120px;
-  display: grid;
-  place-items: center;
+  display: block;
+  object-fit: cover;
   margin-bottom: 15px;
   border-radius: 50%;
   background: var(--pale-blue);
-  color: var(--blue);
-  font-size: 38px;
-  font-weight: 700;
-  letter-spacing: -1px;
 }
 .profile-name { margin: 0 0 7px; font-size: 21px; line-height: 1.35; }
 .profile-detail { margin: 0 0 14px; color: var(--muted); font-size: 13px; line-height: 1.8; }
@@ -78,7 +74,7 @@ h1 { margin: 0 0 3px; color: #172533; font-size: clamp(29px, 3.2vw, 35px); lette
 @media (max-width: 700px) {
   .portfolio { width: min(100% - 36px, 600px); margin-top: 26px; grid-template-columns: 1fr; row-gap: 30px; }
   .profile { display: grid; grid-template-columns: 76px 1fr; column-gap: 16px; align-items: center; }
-  .avatar { width: 76px; height: 76px; grid-row: span 3; margin: 0; font-size: 27px; }
+  .avatar { width: 76px; height: 76px; grid-row: span 3; margin: 0; }
   .profile-name { align-self: end; margin: 0; font-size: 19px; }
   .profile-detail { align-self: start; margin: 2px 0 4px; }
   .profile-links { display: flex; gap: 16px; }
